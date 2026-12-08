@@ -1,0 +1,18 @@
+[package]
+name = "oaio-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow = "1.0.105"
+crossbeam-channel = "0.5.17"
+hidapi = { version = "2.6.7", default-features = false, features = ["windows-native"] }
+log = "0.4.35"
+oaio-plugin-api = { path = "../oaio-plugin-api" }
+serde = { version = "1.0.229", features = ["derive"] }
+toml = "1.2.3"
+winreg = "0.56.0"
+
+[dev-dependencies]
+serde_json = "1.0.154"

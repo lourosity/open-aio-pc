@@ -1,0 +1,17 @@
+[package]
+name = "oaio-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "open-aio"
+path = "src/main.rs"
+
+[dependencies]
+eframe = { version = "0.38.0", default-features = false, features = ["glow", "default_fonts", "accesskit"] }
+env_logger = "0.11.12"
+log = "0.4.35"
+oaio-core = { path = "../oaio-core" }
+oaio-drivers = { path = "../oaio-drivers" }
+rfd = "0.18.0"
